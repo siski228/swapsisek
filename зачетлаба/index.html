@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBase - Каталог книг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка страницы -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">BookBase</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">Каталог</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Основной контент -->
+    <main class="container">
+        <h1>Каталог книг</h1>
+        
+        <!-- Блок фильтрации -->
+        <form class="filter-form" id="filterForm">
+            <input type="text" placeholder="Название книги" id="bookTitle">
+            <select id="bookGenre">
+                <option value="" disabled selected>Жанр</option>
+                <option value="fantasy">Фантастика</option>
+                <option value="detective">Детектив</option>
+                <option value="romance">Роман</option>
+            </select>
+            <button type="submit">Поиск</button>
+        </form>
+        
+        <!-- Сетка карточек -->
+        <div class="books-grid" id="booksGrid">
+            <!-- Карточка 1 -->
+            <div class="book-card" data-id="1" data-genre="fantasy">
+                <div class="book-image">
+                    <img src="images/master i margarita.jpg" alt="Мастер и Маргарита">
+                </div>
+                <div class="book-content">
+                    <h3>Мастер и Маргарита</h3>
+                    <p>Роман Михаила Булгакова, сочетающий в себе элементы сатиры, фантастики и философской притчи. Действие происходит в Москве 1930-х годов и в древнем Иерусалиме.</p>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+            
+            <!-- Карточка 2 -->
+            <div class="book-card" data-id="2" data-genre="romance">
+                <div class="book-image">
+                    <img src="images/cover1__w220.jpg" alt="Преступление и наказание">
+                </div>
+                <div class="book-content">
+                    <h3>Преступление и наказание</h3>
+                    <p>Роман Фёдора Достоевского, одно из важнейших произведений мировой литературы. История бывшего студента Родиона Раскольникова, совершившего убийство.</p>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+            
+            <!-- Карточка 3 -->
+            <div class="book-card" data-id="3" data-genre="fantasy">
+                <div class="book-image">
+                    <img src="images/484-0.webp" alt="1984">
+                </div>
+                <div class="book-content">
+                    <h3>1984</h3>
+                    <p>Антиутопический роман Джорджа Оруэлла, изображающий тоталитарное общество под постоянным контролем "Большого Брата". Классика политической сатиры.</p>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+            
+            <!-- Карточка 4 -->
+            <div class="book-card" data-id="4" data-genre="romance">
+                <div class="book-image">
+                    <img src="images/242-0.webp" alt="Маленький принц">
+                </div>
+                <div class="book-content">
+                    <h3>Маленький принц</h3>
+                    <p>Философская сказка Антуана де Сент-Экзюпери, обращённая как к детям, так и к взрослым. История мальчика с далёкой планеты, путешествующего по Вселенной.</p>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+            
+            <!-- Карточка 5 -->
+            <div class="book-card" data-id="5" data-genre="fantasy">
+                <div class="book-image">
+                    <img src="images/images.jpg" alt="Гарри Поттер и философский камень">
+                </div>
+                <div class="book-content">
+                    <h3>Гарри Поттер и философский камень</h3>
+                    <p>Первая книга серии о юном волшебнике Гарри Поттере, написанная Дж. К. Роулинг. История мальчика, узнавшего о своём магическом происхождении.</p>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+            
+            <!-- Карточка 6 -->
+            <div class="book-card" data-id="6" data-genre="romance">
+                <div class="book-image">
+                    <img src="images/242-0 (1).webp" alt="Война и мир">
+                </div>
+                <div class="book-content">
+                    <h3>Война и мир</h3>
+                    <p>Роман-эпопея Льва Толстого, описывающий русское общество в эпоху войн против Наполеона. Одно из величайших произведений русской литературы.</p>
+                    <button class="details-btn">Подробнее</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <p>© 2025 BookBase</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
